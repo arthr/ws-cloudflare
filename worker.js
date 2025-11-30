@@ -35,6 +35,7 @@ export default {
       "http://127.0.0.1:3000",
       "http://localhost",
       "http://127.0.0.1",
+      "http://localhost:5175"
     ];
 
     // Em desenvolvimento (wrangler dev), permitir origens locais
