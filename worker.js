@@ -31,10 +31,6 @@ export default {
     // Lista de origins permitidas
     const allowedOrigins = [
       "https://jogo.work",
-      "http://localhost:3000",
-      "http://127.0.0.1:3000",
-      "http://localhost",
-      "http://127.0.0.1",
       "http://localhost:5175"
     ];
 
